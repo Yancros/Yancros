@@ -1,0 +1,4 @@
+# specs/
+
+Specs EARS por funcionalidad (una carpeta `NNN-nombre/` con spec.md, plan.md,
+tasks.md). Se crean con la skill `nueva-spec` del plugin scrstandard.
